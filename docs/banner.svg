@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" font-family="'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1120"/><stop offset="1" stop-color="#111C33"/></linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.45" r="0.5"><stop offset="0" stop-color="#F87171" stop-opacity="0.28"/><stop offset="1" stop-color="#F87171" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1200" height="300" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="16" fill="url(#glow)"/>
+  <rect x="1.5" y="1.5" width="1197" height="297" rx="15" fill="none" stroke="#F87171" stroke-opacity="0.22"/>
+  <rect x="64" y="70" width="4" height="150" rx="2" fill="#F87171"/>
+  <text x="88" y="86" fill="#F87171" font-size="15" font-weight="700" letter-spacing="3">GCP VERTEX AI · DATA-TO-TEXT AT SCALE</text>
+  <text x="86" y="150" fill="#F4F7FB" font-size="44" font-weight="800" letter-spacing="0.5">Multimodal Data-to-Text</text>
+  <text x="88" y="192" fill="#9AA7BD" font-size="21">Natural-language image captioning with Vertex AI, then</text><text x="88" y="219" fill="#9AA7BD" font-size="21">caption-to-label filtering for image datasets at scale.</text>
+  <g font-size="15" font-weight="600" fill="#C7D2E4"><g><rect x="88" y="244" width="102" height="30" rx="15" fill="#18233A" stroke="#F87171" stroke-opacity="0.45"/><text x="139" y="264" text-anchor="middle">Vertex AI</text></g><g><rect x="200" y="244" width="135" height="30" rx="15" fill="#18233A" stroke="#F87171" stroke-opacity="0.45"/><text x="267.5" y="264" text-anchor="middle">imagetext@001</text></g><g><rect x="345" y="244" width="53" height="30" rx="15" fill="#18233A" stroke="#F87171" stroke-opacity="0.45"/><text x="371.5" y="264" text-anchor="middle">GCP</text></g><g><rect x="408" y="244" width="61" height="30" rx="15" fill="#18233A" stroke="#F87171" stroke-opacity="0.45"/><text x="438.5" y="264" text-anchor="middle">NLTK</text></g></g>
+  <g stroke-linecap="round">
+      <g fill="#141d33" stroke="#F87171" stroke-width="1.8">
+        <rect x="852" y="74" width="40" height="34" rx="5"/>
+        <rect x="852" y="134" width="40" height="34" rx="5"/>
+        <rect x="852" y="194" width="40" height="34" rx="5"/>
+      </g>
+      <g stroke="#F87171" stroke-width="1.6" fill="none"><path d="M860,100 l10,-12 l8,8 l6,-6"/></g><circle cx="882" cy="82" r="3" fill="#F87171"/>
+      <path d="M858,151 q4,-9 8,0 t8,0 t8,0" stroke="#F87171" stroke-width="1.8" fill="none"/>
+      <g stroke="#F87171" stroke-width="1.6"><path d="M859,205 H885 M859,211 H885 M859,217 H877"/></g>
+      <g stroke="#F87171" stroke-opacity="0.6" stroke-width="1.8" fill="none"><path d="M892,91 C940,110 950,140 972,150"/><path d="M892,151 H968"/><path d="M892,211 C940,192 950,162 972,150"/></g>
+      <circle cx="992" cy="150" r="22" fill="#1a2340" stroke="#F87171" stroke-width="2.5"/><path d="M984,150 l6,6 l12,-14" stroke="#F87171" stroke-width="2.5" fill="none" stroke-linejoin="round"/>
+      <path d="M1016,150 H1044" stroke="#F87171" stroke-width="2"/><path d="M1044,150 l-8,-5 l0,10 Z" fill="#F87171"/>
+      <g stroke="#F87171" stroke-width="2"><path d="M1052,136 H1140 M1052,146 H1140 M1052,156 H1120 M1052,166 H1132"/></g>
+    </g>
+</svg>
