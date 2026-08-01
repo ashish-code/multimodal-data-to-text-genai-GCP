@@ -1,3 +1,6 @@
+<div align="center">
+  <img src="docs/banner.svg" alt="Multimodal Data-to-Text — natural-language image captioning with Vertex AI" width="100%">
+</div>
 # Multimodal Data-to-Text Generation — GCP Vertex AI
 
 A pipeline that uses **Google Vertex AI ImageText** (`imagetext@001`) to generate natural-language captions for large image datasets, then filters and analyses those captions to produce binary classification labels. Built for appliance image classification at scale on Google Cloud Platform.
